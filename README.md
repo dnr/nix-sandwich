@@ -1,5 +1,8 @@
-
 # nix-sandwich
+
+## Successor project
+
+nix-sandwich still works, but current efforts are being directed towards [Styx](https://github.com/dnr/styx).
 
 ## What is this and why?
 
