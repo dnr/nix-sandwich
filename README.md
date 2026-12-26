@@ -2,7 +2,7 @@
 
 ## Successor project
 
-nix-sandwich still works, but current efforts are being directed towards [Styx](https://github.com/dnr/styx).
+nix-sandwich doesn't work well on nar files past 1 GB, so current efforts are being directed towards [Styx](https://github.com/dnr/styx).
 
 ## What is this and why?
 
